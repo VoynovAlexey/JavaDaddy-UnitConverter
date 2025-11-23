@@ -20,6 +20,9 @@ public class ConverterController implements AbstractConverterController {
     @Override
     public ConverterResultDto convert(String request)
             throws CategoryException, UnitException, ValueFormatException, ImpossibleConvertationException {
+        if (request.contains("exit")) {
+            return null;
+        }
         String[] requestSplited = request.split(" ");
         if (requestSplited.length != 4) {
             throw new InputFormatException();

@@ -40,6 +40,7 @@ public class ConverterView implements AbstractConverterView {
         printUnits("Avaiable temperature unit:", TemperatureUnit.class);
         printUnits("Avaiable weight unit:", WeightUnit.class);
         print("Using example: length 10 meter kilometer");
+        print("Type \"exit\" to quit converter");
     }
 
     private <E extends Enum<E>> void printUnits(String msg, Class<E> enumType) {
